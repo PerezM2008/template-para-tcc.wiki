@@ -37,18 +37,21 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 
 ●	Restrições: O sistema deve ser desenvolvido sem custos de licenciamento de software (uso de ferramentas open-source); entrega final vinculada ao calendário acadêmico.
 
-### Entregáveis
 
-	|TAP|
-	|Levantamento de requisitos Funcionais|
-	|Levantamento de requisitos Não Funcionais|
-	|Swagger|
-	|Figma baixa fidelidade|
-	|Figma alta fidelidade|
-	|Diagrama de classes conceitual|
-	|Diagrama de classes logico|
-	|Banco de Dados Físico|
-	|Front-End.|
-	|Back-End.|
+	### 📋 Entregáveis do Projeto - DriveZ
+
+| Entregável | Categoria | Status |
+| :--- | :--- | :---: |
+| **TAP** | Gestão | ✅ |
+| **Levantamento de Requisitos Funcionais** | Definição | ⏳ |
+| **Levantamento de Requisitos Não Funcionais** | Definição | ⏳ |
+| **Swagger** | Documentação | ⏳ |
+| **Figma Baixa Fidelidade** | Design | ⏳ |
+| **Figma Alta Fidelidade** | Design | ⏳ |
+| **Diagrama de Classes Conceitual** | Arquitetura | ⏳ |
+| **Diagrama de Classes Lógico** | Arquitetura | ⏳ |
+| **Banco de Dados Físico** | Dados | ⏳ |
+| **Front-End** | Desenvolvimento | ⏳ |
+| **Back-End** | Desenvolvimento | ⏳ |
 
 
