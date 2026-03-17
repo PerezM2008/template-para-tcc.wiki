@@ -9,3 +9,8 @@
 
 ### Objetivo do Projeto
 Desenvolver uma aplicação voltada para o Trabalho de Conclusão de Curso (TCC) com foco em mobilidade e assistência urbana. O objetivo principal é oferecer uma plataforma eficiente que conecte motoristas a serviços de Guincho e assistência automobilística, proporcionando suporte rápido e acessível em todo o território nacional.
+
+### Justificativa do Projeto
+A concepção do DriveZ fundamenta-se na necessidade crítica de centralizar o atendimento a emergências automobilísticas em uma plataforma única e integrada. Atualmente, a fragmentação de ferramentas e a dependência de processos manuais retardam o tempo de resposta em situações de risco ou pane veicular.
+O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma interface otimizada, facilitando a solicitação de guinchos e serviços correlatos. Com isso, busca-se não apenas a modernização do setor, mas uma redução significativa no esforço cognitivo e no tempo de espera dos usuários em momentos de vulnerabilidade.
+
