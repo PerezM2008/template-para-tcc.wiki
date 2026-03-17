@@ -40,18 +40,18 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 
 	### 📋 Entregáveis do Projeto - DriveZ
 
-| Entregável | Categoria | Status |
+| Entregável | Categoria | 
 | :--- | :--- | :---: |
-| **TAP** | Gestão | ✅ |
-| **Levantamento de Requisitos Funcionais** | Definição | ⏳ |
-| **Levantamento de Requisitos Não Funcionais** | Definição | ⏳ |
-| **Swagger** | Documentação | ⏳ |
-| **Figma Baixa Fidelidade** | Design | ⏳ |
-| **Figma Alta Fidelidade** | Design | ⏳ |
-| **Diagrama de Classes Conceitual** | Arquitetura | ⏳ |
-| **Diagrama de Classes Lógico** | Arquitetura | ⏳ |
-| **Banco de Dados Físico** | Dados | ⏳ |
-| **Front-End** | Desenvolvimento | ⏳ |
-| **Back-End** | Desenvolvimento | ⏳ |
+| **TAP** | Gestão | 
+| **Levantamento de Requisitos Funcionais** | Definição | 
+| **Levantamento de Requisitos Não Funcionais** | Definição | 
+| **Swagger** | Documentação | 
+| **Figma Baixa Fidelidade** | Design | 
+| **Figma Alta Fidelidade** | Design | 
+| **Diagrama de Classes Conceitual** | Arquitetura | 
+| **Diagrama de Classes Lógico** | Arquitetura | 
+| **Banco de Dados Físico** | Dados | 
+| **Front-End** | Desenvolvimento | 
+| **Back-End** | Desenvolvimento | 
 
 
