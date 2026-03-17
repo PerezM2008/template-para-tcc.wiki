@@ -26,4 +26,10 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 |Joao Blesa|Desenvolvedor do Projeto|
 |Matheus Gabriel|Desenvolvedor do Projeto|
 |Paulo Vinicius|Desenvolvedor do Projeto|
-|----------|------------------------|
+|Eduardo Feitosa|Desenvolvedor do Projeto|
+|Fernando Leonid|Interessado na Entrega|
+|Marcel Teixeira|Interessado na Entrega|
+|Yuri Komuta|Interessado na Entrega|
+|João Meyer|Interessado na Entrega|
+
+
