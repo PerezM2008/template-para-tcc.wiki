@@ -63,10 +63,13 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 |Eduardo Feitosa| Mobol|
 
 ### Responsabilidades
-**Desenvolvedor Front-end:**
-- Prototipagem;
-- Código;
-- Coerência - documentação e código;
+
+|**Desenvolvedor Front-end:**|Necessario|
+|---------------------------|
+||- Prototipagem;|
+||- Código;|
+||- Coerência 
+||- documentação e código;|
 
 **Desenvolvedor Back-end:**
 - Documentação;
@@ -81,11 +84,11 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 - Triggers.
 
 **Mobol:**
-- Prototipagem Mobile: Adaptação da interface para telas sensíveis ao toque e dispositivos móveis;
-- Código: Implementação das telas e funcionalidades do aplicativo;
-- Consumo de API: Integração com o Back-end para tráfego de dados;
-- Geolocalização: Implementação de serviços de mapas e GPS;
-- Coerência: Garantir a fidelidade entre a documentação, o design (Figma) e o código final.
+- Prototipagem Mobile
+- Código
+- Consumo de API
+- Geolocalização
+- Coerência
 
 ### Milestones
 | Marco | Descrição |
