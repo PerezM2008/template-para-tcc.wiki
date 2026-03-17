@@ -38,7 +38,7 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 ●	Restrições: O sistema deve ser desenvolvido sem custos de licenciamento de software (uso de ferramentas open-source); entrega final vinculada ao calendário acadêmico.
 
 
-	###Entregáveis do Projeto - DriveZ
+### Entregáveis do Projeto
 
 | Entregável | Categoria | 
 | :--- | :--- |
