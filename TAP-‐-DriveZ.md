@@ -62,6 +62,24 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 |João Vitor| DBA|
 |Eduardo Feitosa| Mobol|
 
+### Responsabilidades
+**Desenvolvedor Front-end:**
+- Prototipagem;
+- Código;
+- Coerência - documentação e código;
+
+**Desenvolvedor Back-end:**
+- Documentação;
+- Código;
+- Coerência - documentação e código;
+
+**DBA:**
+- Modelo Conceitual;
+- Modelo Lógico;
+- Modelo Físico;
+- Views;
+- Triggers.
+
 ### Milestones
 | Marco | Descrição |
 | ------- | ----------- |
