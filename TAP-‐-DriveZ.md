@@ -61,3 +61,11 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 |Paulo Vinicius|Front-End|
 |João Vitor| DBA|
 |Eduardo Feitosa| Mobol|
+
+### Milestones
+| Marco | Descrição |
+| ------- | ----------- |
+| Documentações | 1. TAP<br>2. Levantamento de Requisitos Funcionais<br>3. Levantamento de Requisitos Não Funcionais<br>4. Modelagem do Banco de Dados<br>5. Documentação da API |
+| Prototipação | 1. Wireframe<br>2. Alta Fidelidade |
+| CRUD | Codificação do CRUD de todas as entidades do projeto. |
+| Front-end | Criação das telas, já com a interligação com o Back-End, e todas as suas funcionalidades. |
