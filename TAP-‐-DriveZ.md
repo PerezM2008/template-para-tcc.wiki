@@ -56,6 +56,7 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 
 ### Papeis
 |Nome|Posições|
+|----|--------|
 |Matheus Gabriel|Back-End|
 |Paulo Vinicius|Front-End|
 |João Vitor| DBA|
