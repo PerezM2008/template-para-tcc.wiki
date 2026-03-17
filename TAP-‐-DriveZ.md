@@ -24,4 +24,6 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 |Stakeholders|Interesse|
 |------------|---------|
 |Joao Blesa|Desenvolvedor do Projeto|
+|Matheus Gabriel|Desenvolvedor do Projeto|
+|Paulo Vinicius|Desenvolvedor do Projeto|
 |----------|------------------------|
