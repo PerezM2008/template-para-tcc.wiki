@@ -54,4 +54,9 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 | **Front-End** | Desenvolvimento | 
 | **Back-End** | Desenvolvimento | 
 
-
+### Papeis
+|Nome|Posições|
+|Matheus Gabriel|Back-End|
+|Paulo Vinicius|Front-End|
+|João Vitor| DBA|
+|Eduardo Feitosa| Mobol|
