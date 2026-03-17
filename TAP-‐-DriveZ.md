@@ -40,6 +40,6 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 ### Entregáveis
 | Item | Componentes | Descrição |
 | ---| --- | --- | 
-| Documentação | 1. Protótipo<br> 2.  Requisitos Funcionais (RF) e Não Funcionais (RNF); <br> 3. Documentação da API<br> 4. Levantamento de Requisitos| 1. WireFrame;<br> 2. Alta fidelidade;<br> 3. Modelo Conceitual e Lógico;<br> 4. Swagger;<br> 5. Diagramas de Classe |
+| Documentação | 1. Protótipo<br> 2.  ; <br> 3. Documentação da API<br> 4. Levantamento de Requisitos| 1. WireFrame;<br> 2. Alta fidelidade;<br> 3. Modelo Conceitual e Lógico;<br> 4. Requisitos Funcionais (RF) e Não Funcionais (RNF)<br> 5. Diagramas de Classe |
 
 
