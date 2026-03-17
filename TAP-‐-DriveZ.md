@@ -41,7 +41,7 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 	### 📋 Entregáveis do Projeto - DriveZ
 
 | Entregável | Categoria | 
-| :--- | :--- | :---: |
+| :--- | :--- |
 | **TAP** | Gestão | 
 | **Levantamento de Requisitos Funcionais** | Definição | 
 | **Levantamento de Requisitos Não Funcionais** | Definição | 
