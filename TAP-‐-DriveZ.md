@@ -34,6 +34,7 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 
 ### Premissas e Restrições
 ●	Premissas: Disponibilidade de APIs de geolocalização; adesão de prestadores de serviço à plataforma
+
 ●	Restrições: O sistema deve ser desenvolvido sem custos de licenciamento de software (uso de ferramentas open-source); entrega final vinculada ao calendário acadêmico.
 
 
