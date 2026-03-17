@@ -19,4 +19,4 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 
 ### Estrutura Organizacional
  |Gerente do Projeto|Matheus Gabriel|
-
+ |------------------|---------------|
