@@ -40,7 +40,6 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 ### Entregáveis
 
 	|TAP|
-        |---|
 	|Levantamento de requisitos Funcionais|
 	|Levantamento de requisitos Não Funcionais|
 	|Swagger|
