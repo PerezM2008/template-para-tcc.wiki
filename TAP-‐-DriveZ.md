@@ -80,6 +80,13 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 - Views;
 - Triggers.
 
+**Mobol:**
+- Prototipagem Mobile: Adaptação da interface para telas sensíveis ao toque e dispositivos móveis;
+- Código: Implementação das telas e funcionalidades do aplicativo;
+- Consumo de API: Integração com o Back-end para tráfego de dados;
+- Geolocalização: Implementação de serviços de mapas e GPS;
+- Coerência: Garantir a fidelidade entre a documentação, o design (Figma) e o código final.
+
 ### Milestones
 | Marco | Descrição |
 | ------- | ----------- |
