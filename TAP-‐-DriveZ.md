@@ -15,3 +15,8 @@ A concepção do DriveZ fundamenta-se na necessidade crítica de centralizar o a
 
 O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma interface otimizada, facilitando a solicitação de guinchos e serviços correlatos. Com isso, busca-se não apenas a modernização do setor, mas uma redução significativa no esforço cognitivo e no tempo de espera dos usuários em momentos de vulnerabilidade.
 
+### Descrição do Projeto e principais requisitos 
+
+### Estrutura Organizacional
+ |Gerente do Projeto|Matheus Gabriel|
+
