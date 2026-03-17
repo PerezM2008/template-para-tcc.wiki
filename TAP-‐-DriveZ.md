@@ -38,8 +38,18 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 ●	Restrições: O sistema deve ser desenvolvido sem custos de licenciamento de software (uso de ferramentas open-source); entrega final vinculada ao calendário acadêmico.
 
 ### Entregáveis
-| Item | Componentes | Descrição |
-| ---| --- | --- | 
-| Documentação | 1. Protótipo<br> 2.  ; <br> 3. Documentação da API<br> 4. Levantamento de Requisitos| 1. WireFrame;<br> 2. Alta fidelidade;<br> 3. Modelo Conceitual e Lógico;<br> 4. Requisitos Funcionais (RF) e Não Funcionais (RNF)<br> 5. Diagramas de Classe |
+
+	|TAP|
+        |---|
+	|Levantamento de requisitos Funcionais|
+	|Levantamento de requisitos Não Funcionais|
+	|Swagger|
+	|Figma baixa fidelidade|
+	|Figma alta fidelidade|
+	|Diagrama de classes conceitual|
+	|Diagrama de classes logico|
+	|Banco de Dados Físico|
+	|Front-End.|
+	|Back-End.|
 
 
