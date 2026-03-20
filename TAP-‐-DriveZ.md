@@ -106,3 +106,7 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 | Ausência constante de membro | Baixa| Médio | Encorajar membros que já reportaram que estão com dificuldades |
 | Atrasos por dificuldades com as tecnologias | Baixa| Médio | Priorizar a utilização de tecnologias conhecidas |
 | Falta de comunicação | Baixa| Médio | Motivar a equipe a se comunicar melhor, encorajar a comunicação, deixar claro a importância da comunicação e reforçar os meios de comunicação oficiais da equipe |
+|Atraso com Cronograma|Baixa|Alto| Se organizarem em equipe, e não deixar todos sobrecarregados|
+
+### Fluxo de Caixa do Projeto
+
