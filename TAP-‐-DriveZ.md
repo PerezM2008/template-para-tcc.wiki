@@ -65,10 +65,10 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 ### Responsabilidades
 
 **Desenvolvedor Front-end:**
-- Prototipagem;|
-- Código;|
+- Prototipagem;
+- Código;
 - Coerência 
-- documentação e código;|
+- documentação e código;
 
 **Desenvolvedor Back-end:**
 - Documentação;
