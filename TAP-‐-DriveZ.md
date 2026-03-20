@@ -18,7 +18,7 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 ### Descrição do Projeto e principais requisitos 
  - Nosso Projeto é um local que busca ajudar todos motoristas que passaram ou que vão passar por algum problema na estrada, facilitando a comunicação entre os prestadores de serviços e pessoas com emergências.
 
- ## Os principais requisitos são,
+ ## Os principais requisitos são:
 * Solicitação de ajuda,
 * Mapa localizador,
 * Chat de conversa entre prestador e cliente
