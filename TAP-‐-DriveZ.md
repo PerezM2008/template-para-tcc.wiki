@@ -64,12 +64,11 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 
 ### Responsabilidades
 
-|**Desenvolvedor Front-end:**|Necessario|
-|---------------------------|
-||- Prototipagem;|
-||- Código;|
-||- Coerência 
-||- documentação e código;|
+**Desenvolvedor Front-end:**
+- Prototipagem;|
+- Código;|
+- Coerência 
+- documentação e código;|
 
 **Desenvolvedor Back-end:**
 - Documentação;
