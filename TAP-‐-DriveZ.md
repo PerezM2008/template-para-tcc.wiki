@@ -16,7 +16,7 @@ A concepção do DriveZ fundamenta-se na necessidade crítica de centralizar o a
 O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma interface otimizada, facilitando a solicitação de guinchos e serviços correlatos. Com isso, busca-se não apenas a modernização do setor, mas uma redução significativa no esforço cognitivo e no tempo de espera dos usuários em momentos de vulnerabilidade.
 
 ### Descrição do Projeto e principais requisitos 
- - Nosso Projeto é um local que busca ajudar todos motoristas que passaram ou que vão passar por algum problema na estrada, facilitando a comunicação entre os prestadores de serviços e pessoas com emergências.
+ - Nosso Projeto é um local que visa auxiliar todos os motoristas com possíveis problemas relacionados a dificuldades automotivas utilizando guinchos e outros serviços para atender ao socorro, facilitando a comunicação entre os prestadores de serviços e pessoas que tenham alguma emergências.
 
  ## Os principais requisitos são:
 * Solicitação de ajuda,
