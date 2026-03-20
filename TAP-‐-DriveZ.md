@@ -125,7 +125,7 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 | **Full Stack / Front** | R$ 108,00 | 280h | R$ 30.240,00 |
 | **Full Stack / Back** | R$ 105,00 | 280h | R$ 29.400,00 |
 | **Full Stack / Mobile** | R$ 107,00 | 280h | R$ 29.960,00 |
-| **Total RH** | **-** | **1.120h** | **R$ 120.400,00** |
+| **Total RH** | **-** | **-** | **R$ 120.400,00** |
 
 | Descrição | Custo Estimado |
 | :--- | :--- |
