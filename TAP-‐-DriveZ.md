@@ -119,5 +119,18 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 
 ### Fluxo de Caixa do Projeto
 
+| Papel / Função | Valor Hora | Horas Totais | Subtotal |
+| :--- | :--- | :--- | :--- |
+| **Full Stack / DBA** | R$ 110,00 | 280h | R$ 30.800,00 |
+| **Full Stack / Front** | R$ 108,00 | 280h | R$ 30.240,00 |
+| **Full Stack / Back** | R$ 105,00 | 280h | R$ 29.400,00 |
+| **Full Stack / Mobile** | R$ 107,00 | 280h | R$ 29.960,00 |
+| **Total RH** | **-** | **1.120h** | **R$ 120.400,00** |
 
-
+| Descrição | Custo Estimado |
+| :--- | :--- |
+| **Recursos Humanos (Equipe)** | R$ 120.400,00 |
+| **Tecnologias e Infraestrutura** | R$ 10.000,00 |
+| **Reserva de Contingência** | R$ 10.000,00 |
+| **Marketing e Divulgação** | R$ 5.000,00 |
+| **INVESTIMENTO TOTAL DO PROJETO** | **R$ 145.400,00** |
