@@ -64,6 +64,7 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 
 ### Responsabilidades
 
+
 **Desenvolvedor Front-end:**
 - Prototipagem;
 - Código;
