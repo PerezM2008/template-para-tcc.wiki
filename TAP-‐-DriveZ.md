@@ -96,3 +96,12 @@ O sistema web proposto visa substituir fluxos de trabalho obsoletos por uma inte
 | Prototipação | 1. Wireframe<br>2. Alta Fidelidade |
 | CRUD | Codificação do CRUD de todas as entidades do projeto. |
 | Front-end | Criação das telas, já com a interligação com o Back-End, e todas as suas funcionalidades. |
+
+
+### Riscos
+| Descrição | Probabilidade | Impacto | Ações de mitigação |
+| :-------- | :-----------: | :-----: | :----------------- |
+| Desistência de membro | Baixa| Alto | Não deixar que ocorra um acúmulo de funções para um único membro. Dividir o trabalho de forma que nenhum colaborador fique sobrecarregado |
+| Ausência constante de membro | Baixa| Médio | Encorajar membros que já reportaram que estão com dificuldades |
+| Atrasos por dificuldades com as tecnologias | Baixa| Médio | Priorizar a utilização de tecnologias conhecidas |
+| Falta de comunicação | Baixa| Médio | Motivar a equipe a se comunicar melhor, encorajar a comunicação, deixar claro a importância da comunicação e reforçar os meios de comunicação oficiais da equipe |
